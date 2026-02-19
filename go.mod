@@ -5,7 +5,7 @@ go 1.25.3
 require (
 	github.com/hashicorp/go-multierror v1.1.1
 	github.com/ncruces/go-dns v1.3.2
-	github.com/refraction-networking/utls v1.8.1
+	github.com/refraction-networking/utls v1.8.2
 	github.com/things-go/go-socks5 v0.1.0
 	golang.org/x/net v0.48.0
 	modernc.org/sqlite v1.40.1
